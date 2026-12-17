@@ -1,0 +1,30 @@
+{
+  "name": "wscheck",
+  "version": "0.1.0",
+  "description": "Audit WebSocket server code for origin, transport and parsing hazards",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "wscheck": "bin/wscheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "websocket",
+    "security",
+    "audit",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
